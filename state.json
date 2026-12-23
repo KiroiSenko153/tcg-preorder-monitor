@@ -1,215 +1,8 @@
 {
-  "magic|- 3%": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088039+00:00",
-    "name": "- 3%",
-    "price": "289,99 €",
-    "status": "IN STOCK",
-    "url": "https://games-island.eu/MTG-Phyrexia-All-Will-Be-One-Set-Booster-Box-English"
-  },
-  "magic|- 32%": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088066+00:00",
-    "name": "- 32%",
-    "price": "94,99 €",
-    "status": "IN STOCK",
-    "url": "https://games-island.eu/MtG-Marvel-Super-Heroes-Play-Booster-Box-English"
-  },
-  "magic|- 4%": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088036+00:00",
-    "name": "- 4%",
-    "price": "219,99 €",
-    "status": "IN STOCK",
-    "url": "https://games-island.eu/MTG-Edge-of-Eternities-Play-Booster-Box-English"
-  },
-  "magic|- 5%": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088046+00:00",
-    "name": "- 5%",
-    "price": "259,99 €",
-    "status": "IN STOCK",
-    "url": "https://games-island.eu/MTG-Wilds-of-Eldraine-Draft-Booster-Box-English"
-  },
-  "magic|- 9%": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088064+00:00",
-    "name": "- 9%",
-    "price": "104,99 €",
-    "status": "IN STOCK",
-    "url": "https://games-island.eu/MtG-Marvel-Super-Heroes-Jumpstart-Booster-Box-English"
-  },
-  "magic|about us": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088017+00:00",
-    "name": "About us",
-    "price": "",
-    "status": "PRE-ORDER",
-    "url": "https://games-island.eu/About-Games-Island"
-  },
-  "magic|avatar: the last airbender collector booster box - english": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088070+00:00",
-    "name": "Avatar: The Last Airbender Collector Booster Box - English",
-    "price": "399,99 €",
-    "status": "OUT OF STOCK",
-    "url": "https://games-island.eu/Avatar-The-Last-Airbender-Collector-Booster-Box-English"
-  },
-  "magic|events": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088009+00:00",
-    "name": "Events",
-    "price": "",
-    "status": "PRE-ORDER",
-    "url": "https://games-island.eu/Events-1"
-  },
-  "magic|jobs": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088012+00:00",
-    "name": "Jobs",
-    "price": "",
-    "status": "PRE-ORDER",
-    "url": "https://games-island.eu/Jobs-1"
-  },
-  "magic|march of the machine: the aftermath collector booster box - english": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088078+00:00",
-    "name": "March of the Machine: The Aftermath Collector Booster Box - English",
-    "price": "224,99 €",
-    "status": "IN STOCK",
-    "url": "https://games-island.eu/March-of-the-Machine-The-Aftermath-Collector-Booster-Box-English"
-  },
-  "magic|mtg - foundations play booster box - english": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088074+00:00",
-    "name": "MTG - Foundations Play Booster Box - English",
-    "price": "139,99 €",
-    "status": "OUT OF STOCK",
-    "url": "https://games-island.eu/MTG-Foundations-Play-Booster-Box-English"
-  },
-  "magic|mtg - kaldheim draft booster box - english": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088086+00:00",
-    "name": "MTG - Kaldheim Draft Booster Box - English",
-    "price": "249,99 €",
-    "status": "OUT OF STOCK",
-    "url": "https://games-island.eu/MTG-Kaldheim-Draft-Booster-Box-English"
-  },
-  "magic|mtg - marvel: darkhold destiny booster box - english": {
-    "available_from": "09.04.2027",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088029+00:00",
-    "name": "MTG - Marvel: Darkhold Destiny Booster Box - English",
-    "price": "139,99 €",
-    "status": "PRE-ORDER",
-    "url": "https://games-island.eu/MTG-Marvel-Darkhold-Destiny-Booster-Box-English"
-  },
-  "magic|mtg - marvel: darkhold destiny collector booster box - english": {
-    "available_from": "09.04.2027",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088033+00:00",
-    "name": "MTG - Marvel: Darkhold Destiny Collector Booster Box - English",
-    "price": "379,99 €",
-    "status": "PRE-ORDER",
-    "url": "https://games-island.eu/MTG-Marvel-Darkhold-Destiny-Collector-Booster-Box-English"
-  },
-  "magic|mtg - modern horizons 2 set booster box - english": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088082+00:00",
-    "name": "MTG - Modern Horizons 2 Set Booster Box - English",
-    "price": "349,99 €",
-    "status": "OUT OF STOCK",
-    "url": "https://games-island.eu/Magic-The-Gathering_24"
-  },
-  "magic|mtg - nauctis: the sunken realm booster box - english": {
-    "available_from": "05.02.2027",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088022+00:00",
-    "name": "MTG - Nauctis: The Sunken Realm Booster Box - English",
-    "price": "119,99 €",
-    "status": "PRE-ORDER",
-    "url": "https://games-island.eu/MTG-Nauctis-The-Sunken-Realm-Booster-Box-English"
-  },
-  "magic|mtg - nauctis: the sunken realm collector booster box - english": {
-    "available_from": "05.02.2027",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088026+00:00",
-    "name": "MTG - Nauctis: The Sunken Realm Collector Booster Box - English",
-    "price": "274,99 €",
-    "status": "PRE-ORDER",
-    "url": "https://games-island.eu/MTG-Nauctis-The-Sunken-Realm-Collector-Booster-Box-English"
-  },
-  "magic|mtg - reality fracture collector booster box - english": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088057+00:00",
-    "name": "MTG - Reality Fracture Collector Booster Box - English",
-    "price": "449,99 €",
-    "status": "OUT OF STOCK",
-    "url": "https://games-island.eu/MTG-Reality-Fracture-Collector-Booster-Box-English"
-  },
-  "magic|mtg - reality fracture play booster box - english": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088061+00:00",
-    "name": "MTG - Reality Fracture Play Booster Box - English",
-    "price": "134,99 €",
-    "status": "OUT OF STOCK",
-    "url": "https://games-island.eu/MTG-Reality-Fracture-Play-Booster-Box-English"
-  },
-  "magic|mtg - star trek collector booster box - english": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088050+00:00",
-    "name": "MTG - Star Trek Collector Booster Box - English",
-    "price": "379,99 €",
-    "status": "OUT OF STOCK",
-    "url": "https://games-island.eu/MTG-Star-Trek-Collector-Booster-Box-English"
-  },
-  "magic|mtg - star trek play booster box - english": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088053+00:00",
-    "name": "MTG - Star Trek Play Booster Box - English",
-    "price": "104,99 €",
-    "status": "OUT OF STOCK",
-    "url": "https://games-island.eu/MTG-Star-Trek-Play-Booster-Box-English"
-  },
-  "magic|mtg - the lost caverns of ixalan draft booster box - english": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088043+00:00",
-    "name": "MTG - The Lost Caverns of Ixalan Draft Booster Box - English",
-    "price": "274,99 €",
-    "status": "IN STOCK",
-    "url": "https://games-island.eu/MTG-The-Lost-Caverns-of-Ixalan-Draft-Booster-Box-English"
-  },
-  "magic|news": {
-    "available_from": "",
-    "category": "magic",
-    "last_seen": "2026-12-23T17:45:17.088015+00:00",
-    "name": "News",
-    "price": "",
-    "status": "PRE-ORDER",
-    "url": "https://games-island.eu/News-1"
-  },
   "onepiece|- 25%": {
     "available_from": "",
     "category": "onepiece",
-    "last_seen": "2026-12-23T17:45:17.088005+00:00",
+    "last_seen": "2026-12-23T22:16:16.281422+00:00",
     "name": "- 25%",
     "price": "599,99 €",
     "status": "IN STOCK",
@@ -218,7 +11,7 @@
   "onepiece|about us": {
     "available_from": "",
     "category": "onepiece",
-    "last_seen": "2026-12-23T17:45:17.087997+00:00",
+    "last_seen": "2026-12-23T22:16:16.281412+00:00",
     "name": "About us",
     "price": "",
     "status": "PRE-ORDER",
@@ -227,7 +20,7 @@
   "onepiece|events": {
     "available_from": "",
     "category": "onepiece",
-    "last_seen": "2026-12-23T17:45:17.087989+00:00",
+    "last_seen": "2026-12-23T22:16:16.281401+00:00",
     "name": "Events",
     "price": "",
     "status": "PRE-ORDER",
@@ -236,7 +29,7 @@
   "onepiece|jobs": {
     "available_from": "",
     "category": "onepiece",
-    "last_seen": "2026-12-23T17:45:17.087992+00:00",
+    "last_seen": "2026-12-23T22:16:16.281405+00:00",
     "name": "Jobs",
     "price": "",
     "status": "PRE-ORDER",
@@ -245,7 +38,7 @@
   "onepiece|news": {
     "available_from": "",
     "category": "onepiece",
-    "last_seen": "2026-12-23T17:45:17.087994+00:00",
+    "last_seen": "2026-12-23T22:16:16.281408+00:00",
     "name": "News",
     "price": "",
     "status": "PRE-ORDER",
@@ -254,7 +47,7 @@
   "onepiece|one piece card game - premium booster display (prb01) - english": {
     "available_from": "",
     "category": "onepiece",
-    "last_seen": "2026-12-23T17:45:17.088002+00:00",
+    "last_seen": "2026-12-23T22:16:16.281418+00:00",
     "name": "One Piece Card Game - Premium Booster Display (PRB01) - English",
     "price": "849,99 €",
     "status": "IN STOCK",
@@ -263,7 +56,7 @@
   "riftbound|about us": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087920+00:00",
+    "last_seen": "2026-12-23T22:16:16.281311+00:00",
     "name": "About us",
     "price": "",
     "status": "PRE-ORDER",
@@ -272,7 +65,7 @@
   "riftbound|events": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087906+00:00",
+    "last_seen": "2026-12-23T22:16:16.281293+00:00",
     "name": "Events",
     "price": "",
     "status": "PRE-ORDER",
@@ -281,7 +74,7 @@
   "riftbound|jobs": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087912+00:00",
+    "last_seen": "2026-12-23T22:16:16.281301+00:00",
     "name": "Jobs",
     "price": "",
     "status": "PRE-ORDER",
@@ -290,7 +83,7 @@
   "riftbound|news": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087917+00:00",
+    "last_seen": "2026-12-23T22:16:16.281306+00:00",
     "name": "News",
     "price": "",
     "status": "PRE-ORDER",
@@ -299,7 +92,7 @@
   "riftbound|riftbound grand challenge series am 13.02.27 event ticket": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087926+00:00",
+    "last_seen": "2026-12-23T22:16:16.281318+00:00",
     "name": "Riftbound Grand Challenge Series am 13.02.27 Event Ticket",
     "price": "40,00 €",
     "status": "IN STOCK",
@@ -308,7 +101,7 @@
   "riftbound|riftbound legacy pre-rift event am 22.01.2027 event ticket": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087930+00:00",
+    "last_seen": "2026-12-23T22:16:16.281324+00:00",
     "name": "Riftbound Legacy Pre-Rift Event am 22.01.2027 Event Ticket",
     "price": "30,00 €",
     "status": "IN STOCK",
@@ -317,7 +110,7 @@
   "riftbound|riftbound summoner skirmish januar am 09.01.2027 event ticket": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087935+00:00",
+    "last_seen": "2026-12-23T22:16:16.281330+00:00",
     "name": "Riftbound Summoner Skirmish Januar am 09.01.2027 Event Ticket",
     "price": "10,00 €",
     "status": "IN STOCK",
@@ -326,7 +119,7 @@
   "riftbound|riftbound: league of legends - gift of the rift bundle - english": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087981+00:00",
+    "last_seen": "2026-12-23T22:16:16.281392+00:00",
     "name": "Riftbound: League of Legends - Gift of the Rift Bundle - English",
     "price": "149,99 €",
     "status": "IN STOCK",
@@ -335,7 +128,7 @@
   "riftbound|riftbound: league of legends - legacy booster box - english": {
     "available_from": "29.01.2027",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087940+00:00",
+    "last_seen": "2026-12-23T22:16:16.281338+00:00",
     "name": "Riftbound: League of Legends - Legacy Booster Box - English",
     "price": "109,99 €",
     "status": "PRE-ORDER",
@@ -344,7 +137,7 @@
   "riftbound|riftbound: league of legends - radiance art sleeves | ekko (100ct)": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087950+00:00",
+    "last_seen": "2026-12-23T22:16:16.281350+00:00",
     "name": "Riftbound: League of Legends - Radiance Art Sleeves | Ekko (100ct)",
     "price": "18,99 €",
     "status": "IN STOCK",
@@ -353,7 +146,7 @@
   "riftbound|riftbound: league of legends - radiance art sleeves | ziggs (100ct)": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087954+00:00",
+    "last_seen": "2026-12-23T22:16:16.281357+00:00",
     "name": "Riftbound: League of Legends - Radiance Art Sleeves | Ziggs (100ct)",
     "price": "18,99 €",
     "status": "IN STOCK",
@@ -362,7 +155,7 @@
   "riftbound|riftbound: league of legends - radiance playmat | ekko": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087959+00:00",
+    "last_seen": "2026-12-23T22:16:16.281363+00:00",
     "name": "Riftbound: League of Legends - Radiance Playmat | Ekko",
     "price": "29,99 €",
     "status": "IN STOCK",
@@ -371,7 +164,7 @@
   "riftbound|riftbound: league of legends - radiance playmat | mordekaiser": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087963+00:00",
+    "last_seen": "2026-12-23T22:16:16.281369+00:00",
     "name": "Riftbound: League of Legends - Radiance Playmat | Mordekaiser",
     "price": "29,99 €",
     "status": "IN STOCK",
@@ -380,7 +173,7 @@
   "riftbound|riftbound: league of legends - radiance playmat | seraphine": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087968+00:00",
+    "last_seen": "2026-12-23T22:16:16.281374+00:00",
     "name": "Riftbound: League of Legends - Radiance Playmat | Seraphine",
     "price": "29,99 €",
     "status": "IN STOCK",
@@ -389,7 +182,7 @@
   "riftbound|riftbound: league of legends - radiance playmat | ziggs": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087972+00:00",
+    "last_seen": "2026-12-23T22:16:16.281380+00:00",
     "name": "Riftbound: League of Legends - Radiance Playmat | Ziggs",
     "price": "29,99 €",
     "status": "IN STOCK",
@@ -398,7 +191,7 @@
   "riftbound|riftbound: league of legends - radiance vault bundle - english": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087985+00:00",
+    "last_seen": "2026-12-23T22:16:16.281397+00:00",
     "name": "Riftbound: League of Legends - Radiance Vault Bundle - English",
     "price": "39,99 €",
     "status": "IN STOCK",
@@ -407,7 +200,7 @@
   "riftbound|riftbound: league of legends - vendetta art playmat | vi vs. jinx": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087977+00:00",
+    "last_seen": "2026-12-23T22:16:16.281386+00:00",
     "name": "Riftbound: League of Legends - Vendetta Art Playmat | Vi vs. Jinx",
     "price": "29,99 €",
     "status": "IN STOCK",
@@ -416,7 +209,7 @@
   "riftbound|the power of the cookie - riftbound dice set | 24 acrylic d6 (16 mm)": {
     "available_from": "",
     "category": "riftbound",
-    "last_seen": "2026-12-23T17:45:17.087945+00:00",
+    "last_seen": "2026-12-23T22:16:16.281344+00:00",
     "name": "The Power Of The Cookie - Riftbound Dice Set | 24 Acrylic D6 (16 mm)",
     "price": "29,99 €",
     "status": "IN STOCK",
